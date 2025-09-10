@@ -1,0 +1,3 @@
+artifacts/ckpt_epoch18_valloss0.2675.keras
+artifacts/ckpt_epoch19_valloss0.2485.keras
+artifacts/ckpt_epoch20_valloss0.2371.keras
