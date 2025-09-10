@@ -244,25 +244,5 @@ probs = model.predict([X_seq_scaled, X_eng_scaled])[0]
 label = inv_map[int(np.argmax(probs))]
 print(label, probs.max())
 ```
-Add threshold logic if applying sitting delta flip.
 
----
-## 17. License
-Specify your license (e.g., MIT, Apache 2.0) here.
-
----
-## 18. Acknowledgments
-- TensorFlow / Keras for model framework
-- PySpark for scalable preprocessing potential
-- scikit-learn for metrics & utilities
-
----
-**Next Suggested Experiment Roadmap**
-1. Add jerk & low-frequency spectral features.
-2. Introduce auxiliary static/dynamic head.
-3. Evaluate transition augmentations.
-4. Export ONNX & build lightweight inference wrapper.
-
----
-*Maintained within a single notebook for transparency; modularization into a package can be performed once feature set stabilizes.*
 
